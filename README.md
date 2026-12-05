@@ -57,7 +57,7 @@ Source: [`Employees_db_ERD_modeling.txt`](EmployeeSQL/ERD/Employees_db_ERD_model
 |---|---|
 | ![Histogram](EmployeeSQL/Images/employee_salary_distribution.png) | ![Bar chart](EmployeeSQL/Images/average_salary_by_title.png) |
 
-### 🕵️ The mystery
+###  The mystery
 
 The charts don't look like a real company:
 
@@ -69,7 +69,7 @@ The charts don't look like a real company:
 |---|---|---|---|
 | 499942 | April | **Foolsday** | Technique Leader |
 
-The dataset is synthetic. 🙂
+The dataset is synthetic. 
 
 ## Getting started
 
